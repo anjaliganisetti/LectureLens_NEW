@@ -1,0 +1,6 @@
+{
+  "name": "LectureLens AI",
+  "description": "AI-powered educational SaaS platform converting classroom lectures, audio, and video recordings into structured transcripts, smart notes, interactive quizzes, and grounded Q&A.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

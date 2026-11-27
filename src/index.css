@@ -1,0 +1,61 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+  --font-sans: 'DM Sans', system-ui, -apple-system, sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
+
+  --color-brand-primary: #5145CD;
+  --color-brand-primary-hover: #4338CA;
+  --color-brand-secondary: #2563EB;
+  --color-surface-canvas: #F8F9FC;
+  --color-ink-navy: #172033;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    color: #172033;
+    background-color: #F8F9FC;
+    scroll-behavior: smooth;
+    overflow-x: hidden;
+  }
+
+  body {
+    margin: 0;
+    min-height: 100vh;
+    background-color: #F8F9FC;
+    color: #172033;
+    overflow-x: hidden;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: var(--font-display);
+    letter-spacing: -0.02em;
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Print layout for PDF export of AI Notes */
+@media print {
+  body {
+    background-color: #ffffff !important;
+    color: #172033 !important;
+  }
+
+  .no-print {
+    display: none !important;
+  }
+
+  .print-document {
+    box-shadow: none !important;
+    border: none !important;
+    padding: 0 !important;
+    margin: 0 !important;
+    width: 100% !important;
+    max-width: 100% !important;
+  }
+}
