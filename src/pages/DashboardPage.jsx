@@ -91,7 +91,7 @@ export default function DashboardPage() {
 
   return (
     <DashboardLayout
-      title={`Welcome back${user?.full_name ? `, ${user.full_name.split(' ')[0]}` : ''}`}
+      title={`Welcome${user?.full_name ? `, ${user.full_name.split(' ')[0]}` : ''}`}
       subtitle="Track your uploaded lectures, structured study notes, and quiz mastery."
     >
       {error && (
